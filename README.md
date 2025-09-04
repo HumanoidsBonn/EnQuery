@@ -1,6 +1,8 @@
 # Overview
 Code repository for **"Ensemble Policies for Diverse Query-Generation in Preference Alignment of Robot Navigation"** by J. de Heuvel, F. Seiler, M. Bennewitz, in Proceedings of IEEE International on Human & Robot Interactive Communication (RO-MAN), 2024.
 
+Paper website: https://www.hrl.uni-bonn.de/publications/2024/deheuvel24roman
+
 # Code structure
 The repository consists of:
 - a python module, which bundles all dependencies and a CLI tool for model training, visualization and analysis => enquery_extensions
